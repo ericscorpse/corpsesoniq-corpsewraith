@@ -166,6 +166,14 @@ same as `BACKGROUND`, which hands the whole face over to a finished image the wa
 hand-painted one does. Either way the generator prints the silkscreen on top afterwards, so a
 marking stays with its control rather than being stranded where it was painted.
 
+## Installing
+
+Copy the plugin folder into a `VST2 Plugins` folder on a drive. The zip attached to each release
+contains both arm32 and arm64 builds, so it runs on Gen1 and Gen2 hardware.
+
+Needs MPC OS 3.10.1 or later, with External plugin support switched on under
+Preferences → Enhancements (Beta).
+
 ## Building
 
 This is a plugin for [Akai's MPC Plugin SDK](https://github.com/akaipro/mpc-plugin-builder-sdk).
