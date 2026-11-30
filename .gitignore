@@ -1,0 +1,5 @@
+build/
+dist/
+skin-src/built/
+__pycache__/
+*.pyc

@@ -1,0 +1,17 @@
+{
+  "name": "Corpsewraith",
+  "manufacturer": "Corpsesoniq",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "CwTh",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "file32": "VST/corpsewraith-arm32.so",
+  "file64": "VST/corpsewraith-arm64.so",
+  "description": "Corpsewraith: a pitch shifter and delay after the 1994 original. Eleven modes, a 32 kHz engine with exactly 65536 samples of memory, two independent voices split across the outputs, and feedback that drags every repeat another interval away.",
+  "author": "Corpsesoniq",
+  "url": "",
+  "license": "MIT"
+}
