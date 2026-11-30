@@ -3,3 +3,6 @@ dist/
 skin-src/built/
 __pycache__/
 *.pyc
+
+# Release zips are attached to GitHub releases, never committed here.
+*.zip
