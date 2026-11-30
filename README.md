@@ -3,6 +3,11 @@
 A pitch shifter and delay for the Akai MPC, after the 1994 compact that put both in one box.
 Eleven modes on one rotary, a balance control, and two knobs whose job changes with the mode.
 
+![Corpsewraith on an MPC One](docs/on-hardware.png)
+
+Running on an MPC One, with the easter egg part way through its scroll.
+
+
 Built with the MPC Plugin Builder SDK. 32-bit and 64-bit ARM, so it runs on an MPC One as well
 as on the Gen 2 machines.
 
