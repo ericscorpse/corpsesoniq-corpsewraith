@@ -169,7 +169,7 @@ folder inside a checkout of the SDK and build from the SDK's root:
 
 ```
 git clone https://github.com/akaipro/mpc-plugin-builder-sdk
-git clone https://github.com/YOUR-GITHUB-NAME/corpsewraith mpc-plugin-builder-sdk/plugins/Corpsewraith
+git clone https://github.com/ericscorpse/corpsesoniq-corpsewraith mpc-plugin-builder-sdk/plugins/Corpsewraith
 cd mpc-plugin-builder-sdk
 python3 tools/build.py plugins/Corpsewraith
 python3 tools/package.py plugins/Corpsewraith
