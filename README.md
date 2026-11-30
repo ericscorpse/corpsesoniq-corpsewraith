@@ -1,3 +1,4 @@
+<img width="1280" height="800" alt="Remote Screen 2026-11-30 15 04 43" src="https://github.com/user-attachments/assets/820900e3-a34f-4e07-93db-f2c1b5bdcec8" />
 # Corpsewraith
 
 A pitch shifter and delay for the Akai MPC, after the 1994 compact that put both in one box.
